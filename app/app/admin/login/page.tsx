@@ -50,7 +50,7 @@ export default function AdminLoginPage() {
       <section className="w-full max-w-md rounded-3xl border border-white/10 bg-[#12311f] p-8 shadow-2xl">
         <div className="mb-6 flex items-center gap-3">
           <Image src="/logo-mark.svg" alt="PantryPence logo" width={48} height={48} className="h-12 w-12" />
-          <span className="text-2xl font-semibold tracking-wide">Pantry<span className="text-[#d6b36a]">Pence</span></span>
+          <span className="text-2xl font-semibold tracking-wide"><span>Pantry<span className="text-[#d6b36a]">Pence</span></span></span>
         </div>
         <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#d6b36a]">
           PantryPence administration

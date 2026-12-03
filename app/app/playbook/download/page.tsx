@@ -35,7 +35,7 @@ async function DownloadContent() {
       <div className="mx-auto max-w-3xl text-center">
         <Link href="/" className="inline-flex items-center gap-2.5 text-xl font-semibold tracking-wide">
           <Image src="/logo-mark.svg" alt="PantryPence logo" width={48} height={48} className="h-8 w-8" />
-          Pantry<span className="text-[#d6b36a]">Pence</span>
+          <span>Pantry<span className="text-[#d6b36a]">Pence</span></span>
         </Link>
 
         {hasPurchase ? (

@@ -34,7 +34,7 @@ export default function Home() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between border-b border-white/10 px-4 py-4 sm:px-6">
         <a href="#top" className="flex shrink-0 items-center gap-2.5 whitespace-nowrap text-xl font-semibold tracking-wide" id="top">
           <Image src="/logo-mark.svg" alt="PantryPence logo" width={48} height={48} className="h-8 w-8" />
-          Pantry<span className="text-[#d6b36a]">Pence</span>
+          <span>Pantry<span className="text-[#d6b36a]">Pence</span></span>
         </a>
         <div className="flex shrink-0 items-center gap-3 text-sm font-semibold text-[#c2c3c6] sm:gap-5">
           <a href="#features" className="hidden transition hover:text-[#d6b36a] sm:block">What we review</a>
